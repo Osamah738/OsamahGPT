@@ -1,0 +1,8 @@
+{
+  "name": "OsamahGPT",
+  "description": "A full-featured AI assistant capable of natural text conversations and high-quality image generation using Gemini 3 and 2.5 series models.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
